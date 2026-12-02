@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema/poster-md.schema.json",
+  "title": "Saturday Market",
+  "subtitle": "Vegetables, bread, cheese and flowers from twenty farms within forty kilometres of the square.",
+  "kicker": "Every first Saturday",
+  "start": "2027-05-01T08:00",
+  "end": "13:00",
+  "timezone": "Europe/Lisbon",
+  "venue": "Praça do Coreto",
+  "address": "Quinta Verde, Braga",
+  "lineup": [
+    { "name": "Horta da Ribeira", "role": "greens and herbs" },
+    { "name": "Forno Velho", "role": "sourdough" },
+    { "name": "Queijaria Sete Montes", "role": "goat cheese" },
+    { "name": "Flores da Encosta", "role": "cut flowers" },
+    { "name": "Mel do Gerês", "role": "honey" }
+  ],
+  "price": "Free entry",
+  "url": "https://quintaverde.example/market",
+  "organiser": "Quinta Verde Growers",
+  "colour": "#d8352a",
+  "theme": "bauhaus",
+  "format": "a3",
+  "lang": "en"
+}

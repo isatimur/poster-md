@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Poster social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&amp;family=Hanken+Grotesk:wght@500&amp;family=Martian+Mono:wght@500&amp;display=block">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #191919; color: #f1f1ee; font-family: "Hanken Grotesk", Arial, sans-serif; position: relative;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .copy { position: absolute; left: 72px; top: 58px; width: 600px; }
+  .slug { font: 500 17px/1 "Martian Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #9c9c96; }
+  .slug span { color: #ff2b8a; }
+  h1 { font: 900 132px/.86 "Big Shoulders Display", Impact, sans-serif; text-transform: uppercase; margin: 26px 0 24px; }
+  p { font-size: 31px; line-height: 1.28; color: #d2d2cc; max-width: 560px; }
+  .tags { position: absolute; left: 72px; bottom: 62px; display: flex; gap: 14px; font: 500 16px/1 "Martian Mono", monospace; text-transform: uppercase; letter-spacing: .1em; }
+  .tags span { border: 2px solid #f1f1ee; padding: 10px 14px; }
+  .tags span:first-child { background: #ffd21f; border-color: #ffd21f; color: #141414; }
+  .p { position: absolute; width: 286px; box-shadow: 0 2px 3px rgba(0,0,0,.4), 0 24px 44px rgba(0,0,0,.55); }
+  .a { right: 300px; top: 70px; transform: rotate(-6deg); }
+  .b { right: 40px; top: 40px; transform: rotate(5deg); }
+  .c { right: 170px; top: 150px; transform: rotate(-1deg); width: 300px; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; display: grid; grid-template-columns: repeat(12, 1fr); }
+  .bar i:nth-child(1) { background: #00a0df; } .bar i:nth-child(2) { background: #ff2b8a; } .bar i:nth-child(3) { background: #ffd21f; }
+  .bar i:nth-child(4) { background: #141414; } .bar i:nth-child(5) { background: #3a3a37; } .bar i:nth-child(6) { background: #6b6b66; }
+  .bar i:nth-child(7) { background: #9e9e98; } .bar i:nth-child(8) { background: #d0d0ca; } .bar i:nth-child(9) { background: #80d0ef; }
+  .bar i:nth-child(10) { background: #ff95c4; } .bar i:nth-child(11) { background: #ffe88f; } .bar i:nth-child(12) { background: #7a2a8c; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="slug">poster-md <span>·</span> agent skill</div>
+    <h1>Poster</h1>
+    <p>Describe your event, get a poster for the wall and the matching posts for social media.</p>
+  </div>
+  <div class="tags"><span>A3 · A2 · Tabloid</span><span>Square · Portrait · Story</span><span>MIT</span></div>
+  <img class="p a" src="../../site/shots/static-tea-gig-a3.jpg" alt="">
+  <img class="p b" src="../../site/shots/tide-line-screening-a3.jpg" alt="">
+  <img class="p c" src="../../site/shots/night-shift-hackathon-a3.jpg" alt="">
+  <div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</body>
+</html>

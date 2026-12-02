@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/poster-md.schema.json",
+  "title": "Static Tea\nlive in the basement",
+  "subtitle": "Three loud bands, one small room. Earplugs at the bar, free.",
+  "kicker": "All ages",
+  "start": "2027-04-17T19:30",
+  "end": "23:30",
+  "timezone": "Europe/London",
+  "venue": "The Coal Hole",
+  "address": "Under 41 Mill Lane, Leeds",
+  "lineup": [
+    { "name": "Static Tea" },
+    { "name": "Pigeon Union" },
+    { "name": "The Overdue Library Books", "role": "first ever show" }
+  ],
+  "price": "£6 on the door",
+  "url": "https://coalhole.example/static-tea",
+  "organiser": "Rattle Tin Records",
+  "colour": "#ff2e93",
+  "theme": "xerox",
+  "format": "a3",
+  "lang": "en"
+}

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poster · Describe your event, get a poster for the wall and the matching posts for social media.</title>
+<meta name="description" content="Describe your event, get a poster for the wall and the matching posts for social media. One event file becomes A3, A2 and Tabloid posters plus square, portrait and story posts. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/poster-md/">
+<meta name="theme-color" content="#141414">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Poster: describe your event, get the poster and the posts">
+<meta property="og:description" content="Describe your event, get a poster for the wall and the matching posts for social media.">
+<meta property="og:url" content="https://isatimur.github.io/poster-md/">
+<meta property="og:image" content="https://isatimur.github.io/poster-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Poster: three event posters made by poster-md, in the riso, xerox and cinema themes, pasted on a dark wall.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=Hanken+Grotesk:wght@400;500;700&amp;family=Martian+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="poster-md home"><svg class="reg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M12 0v24M0 12h24"/></svg>poster-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#formats">Formats</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/poster-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="slug">Poster <span>·</span> open-source agent skill <span>·</span> MIT</p>
+        <h1 id="hero-title">Describe your event, get a poster for the wall and the matching posts for social media.</h1>
+        <p class="lede">Tell your coding agent about the night: who, where, when, how much. It writes one small file and turns it into print-ready posters in three sizes and three posts for your feed and stories.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-line" href="#themes">See the themes</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/poster-md</code></p>
+      </div>
+      <div class="wall" aria-label="Three posters made by poster-md">
+        <a class="paste paste-a" href="examples/static-tea-gig-a3.html"><img src="shots/static-tea-gig-a3.jpg" width="764" height="1080" alt="Punk xerox poster for Static Tea live in the basement: a ransom-note headline, halftone dots and a pink date slab"></a>
+        <a class="paste paste-b" href="examples/tide-line-screening-a3.html"><img src="shots/tide-line-screening-a3.jpg" width="764" height="1080" alt="Cinema one-sheet for the film Tide Line: a striped amber sun over dark hills, a serif title and a billing block"></a>
+        <a class="paste paste-c" href="examples/night-shift-hackathon-a3.html"><img src="shots/night-shift-hackathon-a3.jpg" width="764" height="1080" alt="Risograph poster for the Night Shift Hackathon: pink and blue inks overprinted, with a misregistered headline"></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="colourbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="slug">Sheet 01 <span>·</span> how it works</p>
+      <h2 id="how-title">Three steps from a message to a wall.</h2>
+      <ol class="steps">
+        <li>
+          <h3>Describe it</h3>
+          <p>“Poster for our hackathon, 8 to 10 October at the old tram depot, free, register at the link.” The agent asks only for what is missing.</p>
+        </li>
+        <li>
+          <h3>Pick a look</h3>
+          <p>It shows your event in three themes side by side. You choose one. Your colour, your words, nothing made up.</p>
+        </li>
+        <li>
+          <h3>Print and post</h3>
+          <p>One command writes every format: A3, A2 and US Tabloid for print, square, portrait and story for social. PNG too, when Playwright is installed.</p>
+        </li>
+      </ol>
+      <div class="source">
+        <p class="slug">event.json</p>
+        <pre><code>{
+  "title": "Night Shift Hackathon",
+  "start": "2027-10-08T18:00",
+  "end": "2027-10-10T18:00",
+  "timezone": "Europe/Berlin",
+  "venue": "Hall 9, the Old Tram Depot",
+  "price": "Free · register by 1 October",
+  "url": "https://nightshift.example/register",
+  "theme": "riso"
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="formats" class="dark" aria-labelledby="formats-title">
+    <div class="wrap">
+      <p class="slug">Sheet 02 <span>·</span> one source, six formats</p>
+      <h2 id="formats-title">The same event, sized for the wall and for the feed.</h2>
+      <p class="section-lede">The layout adapts to each shape. The headline grows to the largest size that fits, found by binary search. The link becomes a QR code that phones can scan from across the room.</p>
+      <div class="formats">
+        <figure class="crop f-a3"><a href="examples/night-shift-hackathon-a3.html"><img src="shots/night-shift-hackathon-a3.jpg" width="764" height="1080" loading="lazy" alt="The hackathon poster at A3"></a><figcaption><b>A3</b> 297 × 420 mm</figcaption></figure>
+        <figure class="crop f-a2"><a href="examples/night-shift-hackathon-a2.html"><img src="shots/night-shift-hackathon-a2.jpg" width="762" height="1078" loading="lazy" alt="The hackathon poster at A2"></a><figcaption><b>A2</b> 420 × 594 mm</figcaption></figure>
+        <figure class="crop f-tabloid"><a href="examples/night-shift-hackathon-tabloid.html"><img src="shots/night-shift-hackathon-tabloid.jpg" width="760" height="1175" loading="lazy" alt="The hackathon poster at US Tabloid size"></a><figcaption><b>Tabloid</b> 11 × 17 in</figcaption></figure>
+        <figure class="crop f-square"><a href="examples/night-shift-hackathon-square.html"><img src="shots/night-shift-hackathon-square.jpg" width="756" height="756" loading="lazy" alt="The hackathon as a square post"></a><figcaption><b>Square</b> 1080 × 1080</figcaption></figure>
+        <figure class="crop f-portrait"><a href="examples/night-shift-hackathon-portrait.html"><img src="shots/night-shift-hackathon-portrait.jpg" width="756" height="945" loading="lazy" alt="The hackathon as a portrait post"></a><figcaption><b>Portrait</b> 1080 × 1350</figcaption></figure>
+        <figure class="crop f-story"><a href="examples/night-shift-hackathon-story.html"><img src="shots/night-shift-hackathon-story.jpg" width="756" height="1344" loading="lazy" alt="The hackathon as a story, with clear space at the top and bottom"></a><figcaption><b>Story</b> 1080 × 1920</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="slug">Sheet 03 <span>·</span> five themes</p>
+      <h2 id="themes-title">Five print traditions, each with its own type.</h2>
+      <p class="section-lede">Every image is real output from the engine. The artwork is drawn from the event itself, so the same event always gets the same picture. Open one to see the poster.</p>
+      <div class="themes">
+        <figure class="crop">
+          <a href="examples/blue-hour-jazz-a3.html"><img src="shots/blue-hour-jazz-a3.jpg" width="764" height="1080" loading="lazy" alt="Swiss theme: Blue Hour Sessions in a heavy black grotesque, a blue date and a construction of rotated bars"></a>
+          <figcaption><b>swiss</b> A heavy grotesque on a strict grid, one signal colour, arcs or bars.</figcaption>
+        </figure>
+        <figure class="crop">
+          <a href="examples/static-tea-gig-a3.html"><img src="shots/static-tea-gig-a3.jpg" width="764" height="1080" loading="lazy" alt="Xerox theme: a gig flyer with a headline cut from black and pink strips, halftone and tape"></a>
+          <figcaption><b>xerox</b> A gig flyer off a tired photocopier: ransom-note title, toner, tape.</figcaption>
+        </figure>
+        <figure class="crop">
+          <a href="examples/quinta-verde-market-a3.html"><img src="shots/quinta-verde-market-a3.jpg" width="764" height="1080" loading="lazy" alt="Bauhaus theme: a Saturday market poster with a grid of red, yellow and blue circles and quarter-circles"></a>
+          <figcaption><b>bauhaus</b> Circles and bars in red, yellow and blue, a geometric sans in lowercase.</figcaption>
+        </figure>
+        <figure class="crop">
+          <a href="examples/hoshizora-record-fair-a3.html"><img src="shots/hoshizora-record-fair-a3.jpg" width="764" height="1080" loading="lazy" alt="Riso theme: a Japanese record fair poster in pink and blue ink, with a pink plate printed off register"></a>
+          <figcaption><b>riso</b> Two inks overprinted on off-white stock, slightly off register, with grain.</figcaption>
+        </figure>
+        <figure class="crop">
+          <a href="examples/tide-line-screening-a3.html"><img src="shots/tide-line-screening-a3.jpg" width="764" height="1080" loading="lazy" alt="Cinema theme: Tide Line, a film one-sheet with a striped sun over hills and a condensed billing block"></a>
+          <figcaption><b>cinema</b> A film one-sheet at dusk: striped sun, projector beam, billing block.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="paper" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="slug">Sheet 04 <span>·</span> examples</p>
+      <h2 id="examples-title">Seven invented events, in any language.</h2>
+      <p class="section-lede">Dates come out in the poster’s language. Arabic runs right to left; Japanese breaks at phrases. Each link opens all six formats of one event.</p>
+      <ul class="examples">
+        <li><a href="examples/blue-hour-jazz-formats.html"><b>Blue Hour Sessions</b><span>jazz night · Lisbon · swiss</span></a></li>
+        <li><a href="examples/night-shift-hackathon-formats.html"><b>Night Shift Hackathon</b><span>hackathon · Leipzig · riso</span></a></li>
+        <li><a href="examples/quinta-verde-market-formats.html"><b>Saturday Market</b><span>farmers market · Braga · bauhaus</span></a></li>
+        <li><a href="examples/tide-line-screening-formats.html"><b>Tide Line</b><span>film screening · Porto · cinema</span></a></li>
+        <li><a href="examples/shaded-streets-talk-formats.html"><b lang="ar" dir="rtl">شوارع بظلّ أكثر</b><span>community talk · Amman · Arabic · swiss</span></a></li>
+        <li><a href="examples/hoshizora-record-fair-formats.html"><b lang="ja">星降る夜のレコード市</b><span>record fair · Kyoto · Japanese · riso</span></a></li>
+        <li><a href="examples/static-tea-gig-formats.html"><b>Static Tea</b><span>basement gig · Leeds · xerox</span></a></li>
+      </ul>
+      <ul class="facts">
+        <li><b>No invented facts.</b> The agent uses only the names, dates and prices you give.</li>
+        <li><b>Safe text.</b> Everything you type is escaped, in every field and theme.</li>
+        <li><b>Time zones.</b> Give the city’s zone and the poster prints the offset, such as GMT+1.</li>
+        <li><b>No dependencies.</b> One Node script. Playwright is optional, for PNG and PDF.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="dark" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="slug">Sheet 05 <span>·</span> install</p>
+      <h2 id="install-title">Install it where you work.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/poster-md
+/plugin install poster-md@poster-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/poster-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx poster-md pack event.json --theme riso</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="colourbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap foot-row">
+    <p class="wordmark">poster-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/poster-md">Source on GitHub</a>. The QR encoder comes from <a href="https://github.com/isatimur/menu-md">menu-md</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

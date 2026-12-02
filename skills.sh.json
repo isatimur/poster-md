@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Poster",
+      "description": "Describe your event, get a poster for the wall and the matching posts for social media.",
+      "skills": ["poster-md"]
+    }
+  ]
+}

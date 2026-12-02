@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      # The engine has no runtime dependencies. The one dev dependency, jsQR,
+      # decodes the QR codes in test/qr.test.mjs.
+      - run: npm ci
+      # Engine, fit, QR, XSS, CLI and repo tests.
+      - run: npm test
+      - name: Validate every example and pack it into every format
+        run: |
+          for f in examples/*.json; do
+            node cli/poster-md.mjs validate "$f"
+            node cli/poster-md.mjs pack "$f" --out "$RUNNER_TEMP/$(basename "${f%.json}")" --no-png
+          done
+
+  repo-check:
+    name: Repo check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Manifests, versions, layout, skill links, site links, npm pack contents.
+      - run: npm run check
+      - name: Show what npm would publish
+        run: npm pack --dry-run

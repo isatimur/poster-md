@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/poster-md.schema.json",
+  "title": "Night Shift Hackathon",
+  "subtitle": "Forty-eight hours to build tools for the city's food banks. Teams of up to four, mentors on call all night.",
+  "kicker": "Build weekend No. 4",
+  "start": "2027-10-08T18:00",
+  "end": "2027-10-10T18:00",
+  "timezone": "Europe/Berlin",
+  "venue": "Hall 9, the Old Tram Depot",
+  "address": "Depotweg 9, Leipzig",
+  "lineup": [
+    { "name": "Mira Okonkwo", "role": "opening talk" },
+    { "name": "Lars Feld", "role": "data mentor" },
+    { "name": "Priya Raman", "role": "design mentor" },
+    { "name": "Theo Brandt", "role": "hardware lab" }
+  ],
+  "price": "Free · register by 1 October",
+  "url": "https://nightshift.example/register",
+  "organiser": "Open Depot Collective",
+  "colour": "#ff48b0",
+  "theme": "riso",
+  "format": "a3",
+  "lang": "en"
+}

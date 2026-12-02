@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "poster-md",
+  "displayName": "Poster",
+  "version": "0.1.0",
+  "description": "Describe your event, get a poster for the wall and the matching posts for social media. A3, A2 and Tabloid posters plus square, portrait and story posts from one event file, in five themes. Install: /plugin marketplace add isatimur/poster-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/poster-md/",
+  "repository": "https://github.com/isatimur/poster-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

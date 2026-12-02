@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/poster-md.schema.json",
+  "title": "星降る夜のレコード市",
+  "subtitle": "中古レコード二千枚と、夜十時までのDJ。持ち込みの交換もできます。",
+  "kicker": "第五回",
+  "start": "2027-07-24T15:00",
+  "end": "22:00",
+  "timezone": "Asia/Tokyo",
+  "venue": "喫茶ほしぞら 二階",
+  "address": "京都市左京区 北白川 三丁目 7-2",
+  "lineup": [
+    { "name": "DJ 夜鷹", "role": "昭和歌謡" },
+    { "name": "みどり川", "role": "ジャズとボサノヴァ" },
+    { "name": "Kenta Mori", "role": "シティポップ" }
+  ],
+  "price": "入場無料",
+  "url": "https://hoshizora.example/records",
+  "organiser": "ほしぞらレコード倶楽部",
+  "colour": "#ff48b0",
+  "theme": "riso",
+  "format": "a3",
+  "lang": "ja"
+}

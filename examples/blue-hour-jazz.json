@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/poster-md.schema.json",
+  "title": "Blue Hour Sessions",
+  "subtitle": "Late jazz from the Ines Varela Quartet, with two sets and an open jam after midnight.",
+  "kicker": "Season 3 · Night 7",
+  "start": "2027-03-13T21:30",
+  "end": "2027-03-14T01:30",
+  "timezone": "Europe/Lisbon",
+  "venue": "The Low Lantern",
+  "address": "Rua das Gaivotas 18, Lisbon",
+  "lineup": [
+    {
+      "name": "Ines Varela",
+      "role": "tenor saxophone"
+    },
+    {
+      "name": "Tomás Reis",
+      "role": "piano"
+    },
+    {
+      "name": "Ada Mbeki",
+      "role": "double bass"
+    },
+    {
+      "name": "Jun Okafor",
+      "role": "drums"
+    }
+  ],
+  "price": "€12 at the door",
+  "url": "https://lowlantern.example/blue-hour",
+  "organiser": "Low Lantern Jazz Club",
+  "colour": "#1f4fd8",
+  "theme": "swiss",
+  "format": "a3",
+  "lang": "en"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/poster-md.schema.json",
+  "title": "Tide Line",
+  "subtitle": "A fisherman's daughter takes the family boat out alone. Shown on a restored 35 mm print, then a talk with the director.",
+  "kicker": "Outdoor cinema · Reel 12",
+  "start": "2027-08-21T21:15",
+  "end": "23:30",
+  "timezone": "Europe/Lisbon",
+  "venue": "Cine-Terraço do Molhe",
+  "address": "Avenida do Farol 3, Porto",
+  "lineup": [
+    { "name": "Marta Sousa Lobo", "role": "directed by" },
+    { "name": "Inês Galvão", "role": "starring" },
+    { "name": "Rui Tavares Neto", "role": "with" },
+    { "name": "Kofi Mensah", "role": "music by" }
+  ],
+  "price": "€5 · bring a blanket",
+  "url": "https://molhe.example/tide-line",
+  "organiser": "Cineclube do Molhe",
+  "colour": "#e8a33d",
+  "theme": "cinema",
+  "format": "a3",
+  "lang": "en"
+}

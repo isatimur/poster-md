@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/poster-md.schema.json",
+  "title": "شوارع بظلّ أكثر",
+  "subtitle": "حديث مفتوح عن زراعة الأشجار في أحيائنا، مع أسئلة من الحضور وشاي بعد الحديث.",
+  "kicker": "حديث الشهر",
+  "start": "2027-06-10T18:30",
+  "end": "20:00",
+  "timezone": "Asia/Amman",
+  "venue": "مكتبة الحيّ، قاعة الياسمين",
+  "address": "شارع الزيتون 12، عمّان",
+  "lineup": [
+    { "name": "د. سلمى حداد", "role": "مهندسة مناظر طبيعية" },
+    { "name": "يوسف الخطيب", "role": "جمعية جيران الشجر" }
+  ],
+  "price": "الدخول مجاني",
+  "url": "https://jiran-alshajar.example/talk",
+  "organiser": "جمعية جيران الشجر",
+  "colour": "#0f7a5a",
+  "theme": "swiss",
+  "format": "a3",
+  "lang": "ar"
+}
