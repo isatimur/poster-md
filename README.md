@@ -38,7 +38,7 @@ npx skills add isatimur/poster-md
 Command line (Node 20 or newer):
 
 ```bash
-npx poster-md pack event.json --theme riso
+npx github:isatimur/poster-md pack event.json --theme riso
 ```
 
 ## Ask your agent
